@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #2f3647;
+    color: #f1f5f9;
+}
+
+/* Contenedor */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* Formularios */
+.form-card {
+    max-width: 520px;
+    margin: 16px auto;
+    background: #1f2937;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin: 8px 0 4px;
+    color: #cbd5e1;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background: #333842;
+    color: #f1f5f9;
+}
+
+/* Botones */
+a {
+    color: #ffffff;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+th,td {
+    border: 1px solid #334155;
+    padding: 8px;
+    text-align: left;
+}
+
+thead th {
+    background: #0b1220;
+}
